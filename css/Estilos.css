@@ -1,0 +1,52 @@
+.calendarios {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.mes {
+    text-align: center;
+}
+
+.calendario {
+    border-collapse: collapse;
+    width: 250px;
+}
+
+.calendario th,
+.calendario td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: center;
+}
+
+.calendario th {
+    background-color: #e0e0e0;
+}
+
+/* COLORES DE PARCIALES */
+.parcial1 {
+    background-color: #90caf9;
+    font-weight: bold;
+}
+
+.parcial2 {
+    background-color: #a5d6a7;
+    font-weight: bold;
+}
+
+.parcial3 {
+    background-color: #fff59d;
+    font-weight: bold;
+}
+
+.final {
+    background-color: #ef9a9a;
+    font-weight: bold;
+}
+
+/* LEYENDAS */
+.leyenda {
+    font-size: 14px;
+    margin: 5px 0;
+}
